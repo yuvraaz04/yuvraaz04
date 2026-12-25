@@ -14,9 +14,9 @@
 
 ## Tech Stack
 
-* Programming & Databases:* Python, SQL, Java, C, C++, MySQL, SQL Server, PL/SQL, MongoDB, SQLite, MariaDB
-* Data Analytics & Visualization:*  Power BI, Tableau, Microsoft Excel, Power Query, DAX
-* Tools & Platforms:* Jupyter Notebook, Google Colab, Anaconda, DBeaver, Git & GitHub, VS Code, MS Office
+* Programming & Databases: Python, SQL, Java, C, C++, MySQL, SQL Server, PL/SQL, MongoDB, SQLite, MariaDB
+* Data Analytics & Visualization:  Power BI, Tableau, Microsoft Excel, Power Query, DAX
+* Tools & Platforms: Jupyter Notebook, Google Colab, Anaconda, DBeaver, Git & GitHub, VS Code, MS Office
 
 ---
 
