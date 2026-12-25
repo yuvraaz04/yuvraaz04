@@ -1,6 +1,6 @@
 # Hi, I'm Yuvraj👋
 
- MCA Student | Data Analyst | Flutter Developer
+ MCA Student | Data Analyst 
 
 ---
 
@@ -9,22 +9,22 @@
 * Aspiring Data Analyst skilled in Power BI, Tableau & Data Visualization
 * Interested in extracting insights from data and creating impactful dashboards
 * Learning Machine Learning, Explainable AI & Data Analytics concepts
-* Flutter Developer (UI + Firebase) with clean design approach
 
 ---
 
 ## Tech Stack
 
-* Languages: Dart, Python, Java
-* Frameworks: Flutter, Flask
-* Tools: Firebase, Git, GitHub, PowerBI, Tableau
+**Programming & Databases:** Python, SQL, Java, C, C++, MySQL, SQL Server, PL/SQL, MongoDB, SQLite, MariaDB
+**Data Analytics & Visualization:**  Power BI, Tableau, Microsoft Excel, Power Query, DAX
+**Tools & Platforms:** Jupyter Notebook, Google Colab, Anaconda, DBeaver, Git & GitHub, VS Code, MS Office
 
 ---
 
 ## Projects
 
-* Crime Data Analysis
 * Churn Data Analysis
+* Sales Data Analysis
+* Crime Data Analysis
 * Student Performance Prediction
 * Face Recognition Attendance System
 * Expense Tracker App
