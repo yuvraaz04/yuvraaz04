@@ -24,6 +24,7 @@
 
 * Churn Data Analysis
 * Sales Data Analysis
+* UPI Transaction Analysis
 * Crime Data Analysis
 * Student Performance Prediction
 * Face Recognition Attendance System
